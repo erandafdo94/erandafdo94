@@ -6,6 +6,12 @@
 
 Usually somewhere between a .NET service, a message queue, and a test that *definitely passed locally*.
 
+<p align="center">
+  <img src="https://media.giphy.com/media/QMHoU66sBXqqLqYvGO/giphy.gif" width="360" alt="Cartoon dog sipping coffee in a burning room, saying this is fine" />
+  <br />
+  <sub>Me watching prod after "it worked on my machine."</sub>
+</p>
+
 I've spent **8+ years** building software across finance, healthcare, and public-sector systems. Along the way: leading teams, untangling legacy code, and moving systems between clouds without taking them offline.
 
 ### The usual suspects
